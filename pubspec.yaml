@@ -1,0 +1,51 @@
+name: snake_ladder
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # iOS-style icons
+  cupertino_icons: ^1.0.8
+
+  # Local storage
+  shared_preferences: ^2.5.5
+
+  # API / HTTP
+  dio: ^5.9.0
+
+  # Retrofit API client
+  retrofit: ^4.9.0
+
+  # JSON model annotations
+  json_annotation: ^4.12.0
+  audioplayers: ^6.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Flutter recommended lints
+  flutter_lints: ^6.0.0
+
+  # Retrofit code generation
+  retrofit_generator: ^10.0.0
+
+  # JSON code generation
+  json_serializable: ^6.11.0
+
+  # Code generator
+  build_runner: ^2.7.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/sounds/
